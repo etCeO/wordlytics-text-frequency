@@ -2,7 +2,7 @@
 
 **An interactive text analysis tool that extracts, processes, and visualizes word frequency patterns from uploaded text files.**
 
-[**🌐 View the Live Demo**](https://etceo.github.io/.wRdLtcs/)
+[**🌐 View the Live Demo**](https://etceo.github.io/wordlytics-text-frequency/)
 
 ---
 
@@ -406,7 +406,7 @@ Now limit the output in the table only to the first 100 rows.
 
 The easiest way to experience Wordlytics is through the deployed web application:
 
-**[🌐 Launch Wordlytics: Word Frequency Counter](https://etceo.github.io/.wRdLtcs/)**
+**[🌐 Launch Wordlytics: Word Frequency Counter](https://etceo.github.io/wordlytics-text-frequency/)**
 
 Upload a `.txt` document and submit it for analysis to explore the resulting word frequencies and filtered vocabulary visualization.
 
@@ -455,7 +455,7 @@ It is not represented as an entirely human-authored web codebase or as a product
 Independent Developer | Data Science Graduate | AI-Assisted Development Enthusiast
 
 - **Email:** [ethan.lopez.ernesto@gmail.com](mailto:ethan.lopez.ernesto@gmail.com)
-- **Live Application:** [Wordlytics: Word Frequency Counter](https://etceo.github.io/.wRdLtcs/)
+- **Live Application:** [Wordlytics: Word Frequency Counter](https://etceo.github.io/wordlytics-text-frequency/)
 - **Broader Initiative:** Ethan LLM Works
 
 ---
